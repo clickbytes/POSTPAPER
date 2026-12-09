@@ -11,3 +11,6 @@ This repository presents a hypothetical corporate product ecosystem by EIRENE. I
 - Preserve legacy paper fallback and legal exceptions; do not promise workforce or sustainability outcomes without validation.
 - Update the readiness matrix and references when claims change. Avoid duplicating capabilities as separate services without justification.
 - Do not silently select a legal or open-source license on behalf of the owner.
+
+## Visual/scenario presentation v0.2
+Keep the 12-image visual atlas, scenario catalogue and interactive showcase synchronized. Use scenario IDs consistently; do not convert qualitative readiness into completion percentages. Maintain independent technical, legal/institutional and economic conditions. The showcase must remain static, accessible, synthetic and free of external scripts; illustrative economic inputs must never be reported as observed data. Preserve optional E-paper and the human postal role without promising unchanged employment.

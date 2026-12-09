@@ -1,5 +1,5 @@
 # POSTPAPER — concept proposal
-**EIRENE / Concept v0.1 / 9 December 2026**
+**EIRENE / Concept v0.2 / 9 December 2026**
 
 ## Purpose
 EIRENE is a hypothetical technology corporation that could supply a cross-vendor ecosystem for correspondence after paper. It is not asserted to exist, be incorporated, own intellectual property, hold accreditation, or have agreements with any named organization. This repository is a public concept presentation, not a research program or a production codebase.
@@ -37,3 +37,7 @@ No social credit system, compulsory device, universal identity directory, mandat
 
 ## Success criterion
 A recipient can receive, verify, read, acknowledge, export and retain a document using an ordinary phone or optional e-paper device, including a properly authorized in-person workflow, without requiring the issuer to print it. Those who cannot or do not wish to use this path retain an accessible alternative.
+
+## Visual proposal and scenario evidence
+![Product family](../assets/v02/01-vision.svg)
+See the [visual atlas](VISUAL_ATLAS.md) and [30-scenario matrix](SCENARIOS.md). The initial offer is an interoperable software client using existing delivery services. Dedicated hardware and postal-operator integration are conditional expansions. The updated proposal separates technical possibility from legal approval and operational evidence.

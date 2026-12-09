@@ -30,3 +30,8 @@ Batteryless electronic tags and specialized displays are a possible future branc
 
 ## Validation checklist
 Measure offline usability, reading comfort, contrast, refresh latency, accessibility, battery use, failure recovery, ghosting, thermal behavior, storage security, repair cost, usable life and environmental impact. Compare with existing phones, tablets and e-readers instead of assuming a dedicated device is better.
+
+## v0.2 product family
+![Phone and e-paper interfaces](../assets/v02/05-wallet.svg)
+
+The terminal is not a requirement for using the document service, and a phone-only implementation should be the first reference client. The display is bistable, not an inherently secure archive; abrupt loss of power can leave an image visible. Full device power and storage behavior must be tested separately. See [S23–S24 in the scenario atlas](SCENARIOS.md).

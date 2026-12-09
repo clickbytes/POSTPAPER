@@ -35,3 +35,10 @@ Cost per completed delivery = (allocated device cost + service cost + operator l
 
 ## Corporate principles
 EIRENE could earn revenue through enterprise integrations, managed services, support or optional hardware. Avoid charging citizens merely to read, verify or export essential documents. Public and regulated services should follow applicable access and procurement rules. Preserve choice, portability, worker consultation, and accessible in-person assistance. No partnership or market adoption is claimed.
+
+## v0.2 visual adoption plan
+![Transition path](../assets/v02/10-transition.svg)
+
+![Enterprise lifecycle](../assets/v02/06-office.svg)
+
+Begin with users who already have digital access and organizations that can issue non-binding correspondence. Compare ordinary digital delivery, current hybrid printing and proposed assisted handover. The showcase includes a transparent illustrative letter-mass calculation, not measured data or an environmental or staffing claim. Treat optional hardware as justified only by demonstrated unmet need.

@@ -75,3 +75,8 @@ This is a qualitative concept assessment, not measured TRL or an EIRENE implemen
 4. **Only if justified:** dedicated hardware and further material experiments.
 
 No EIRENE production capability, partnerships, pilot data or corporate incorporation is asserted. The static demo illustrates behavior only.
+
+## v0.2 scenario cross-reference
+![Reality map](../assets/v02/12-reality.svg)
+
+The original component table has 42 rows: 13 AVAILABLE, 11 FEASIBLE, 9 PLAUSIBLE, 5 RESEARCH (including deferred), and 4 UNPROVEN (including rejected). These counts refer to components, not implemented features or certification. The separate [30-scenario atlas](SCENARIOS.md) evaluates use cases with legal/institutional and economic columns. Its five next-action classes are deliberately not interchangeable with a numeric TRL or a probability of success.

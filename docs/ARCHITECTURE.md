@@ -52,3 +52,10 @@ The system cannot promise that an already photographed or exported document is r
 
 ## Interoperability-first choice
 Bridge to eIDAS trust providers, European digital identity wallets, national registered-delivery services and enterprise DMS where authorized. Preserve non-EIRENE clients and open export. A new national identity system is unnecessary. See [references](REFERENCES.md) and [readiness](READINESS.md).
+
+## v0.2 visual details and platform reality
+![Addressing](../assets/v02/08-address.svg)
+
+![Scoped issuer admission](../assets/v02/07-trust.svg)
+
+The NFC Forum handover specification supports negotiation of a secondary carrier, but application access and device modes vary. Android Beam was deprecated in Android 10; Apple's Core NFC documentation describes tag reading/writing and supported tag protocols, not a universal arbitrary-phone file-transfer API. Test a dedicated reader/tag endpoint or QR discovery with authenticated BLE/Wi-Fi. Do not promise tap-only compatibility on every handset. See R14–R15 and [S06, S14–S15](SCENARIOS.md).

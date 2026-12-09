@@ -45,3 +45,14 @@ Where a statutory address exists (e.g. Polish ADE), use its recognized service a
 
 ## What is not implied
 NFC proximity alone does not authenticate a person or establish consent, legal receipt, time of receipt or reading. No guarantee that every postal route or job is unchanged. No obligation to force paperless delivery on unwilling or excluded recipients.
+
+## v0.2 illustrated workflows
+![Doorstep storyboard](../assets/v02/03-doorstep.svg)
+
+![Home inbox](../assets/v02/04-home.svg)
+
+![Polish public hybrid baseline](../assets/v02/11-polish-bridge.svg)
+
+![Fallback decision](../assets/v02/09-exceptions.svg)
+
+Polish public e-delivery and PUH operate under specific procedures; government guidance in 2026 describes public/qualified delivery evidence, exceptions and current printed PUH. Receipt semantics may include events other than a personal confirmation under the applicable procedure. POSTPAPER's explicit acknowledgment is an illustrative local event, not a replacement for statutory rules. See [scenario atlas](SCENARIOS.md) and R11–R16.
